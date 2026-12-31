@@ -40,7 +40,7 @@ Nexora/
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/Nexora-Landing-Page.git
+   git clone https://github.com/sathvikgoparaju/Nexora-Landing-Page.git
    ```
 
 2. Open the project folder in VS Code.
